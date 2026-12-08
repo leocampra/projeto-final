@@ -21,20 +21,34 @@ WHERE oi.order_id IS NULL;
 -- QUERY 1 - Vendas por produto e loja
 
 SELECT
-    oi.order_id,
-    TO_CHAR(o.order_tms, 'YYYY-MM-DD')  AS data_pedido,
-    o.order_status                      AS status,
-    s.store_name                        AS loja,
-    p.product_name                      AS produto,
-    oi.unit_price                       AS preco_unitario,
-    oi.quantity                         AS quantidade,
-    oi.unit_price * oi.quantity         AS valor_item
-FROM co.order_items oi
-LEFT JOIN co.orders   o ON o.order_id = oi.order_id
-LEFT JOIN co.products p ON p.product_id = oi.product_id
-LEFT JOIN co.stores   s ON s.store_id = o.store_id
-WHERE o.order_status = 'COMPLETE'
-ORDER BY oi.order_id, oi.line_item_id;
+    order_id,
+    data_pedido,
+    status,
+    loja,
+    produto,
+    preco_unitario,
+    quantidade,
+    valor_item,
+    total_linhas
+FROM (
+    SELECT
+        oi.order_id,
+        oi.line_item_id,
+        TO_CHAR(o.order_tms, 'YYYY-MM-DD')  AS data_pedido,
+        o.order_status                      AS status,
+        s.store_name                        AS loja,
+        p.product_name                      AS produto,
+        oi.unit_price                       AS preco_unitario,
+        oi.quantity                         AS quantidade,
+        oi.unit_price * oi.quantity         AS valor_item,
+        COUNT(*) OVER ()                    AS total_linhas
+    FROM co.order_items oi
+    LEFT JOIN co.orders   o ON o.order_id = oi.order_id
+    LEFT JOIN co.products p ON p.product_id = oi.product_id
+    LEFT JOIN co.stores   s ON s.store_id = o.store_id
+    WHERE o.order_status = 'COMPLETE'
+)
+ORDER BY order_id, line_item_id;
 
 -- QUERY 2 — Estoque por loja física (com localização)
 -- Objetivo: analisar o estoque e a distribuição geográfica das lojas.
