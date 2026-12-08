@@ -35,3 +35,26 @@ A diretoria precisa de duas informações:
 **Query 2 — Estoque por loja física (com localização)**
 - Objetivo: analisar o estoque e a distribuição geográfica das lojas.
 - Relacionamento sugerido: INVENTORY com LEFT JOIN em STORES e PRODUCTS.
+
+## Principais resultados
+
+### Vendas (Query 1)
+
+| Medida | Valor do item |
+|---|---|
+| Média | 78,79 |
+| Mediana | 65,45 |
+| Mínimo | 5,65 |
+| Máximo | 245,60 |
+| Desvio padrão | 52,84 |
+
+![Histograma do valor do item](graficos/q1_histograma_valor_item.png)
+
+- A média é maior que a mediana: poucos itens caros puxam a média para cima (assimetria à direita). Para descrever o item típico, a mediana é melhor.
+- **1 outliers** acima de 230,67. São produtos caros comprados em 5 unidades: vendas legítimas, não erros.
+Fazendo analise dos dados levantei a seguinte pergunta. Olhando as colunas preco_unitario e quantidade dos outliers. Eles são erro ou venda legítima? Devem ser apagados?
+A conclusão é que não deve ser apagada sem antes validar se de fato não existem 5 vendas para o item apontado pelo outliers uma vez que existem vendas de 1 a 4 do mesmo item, no outilers apresentou 5 vendas do item.
+- A **loja Online fatura 70,4 %** do total (211.107,78 de 299.889,62). O valor típico de um item, porém, é quase igual nos dois tipos de loja (mediana 66,56 × 63,36). A diferença está no volume, não no tamanho da venda.
+- O faturamento mensal cresce até **janeiro de 2022** (32.845,05). As quedas em fevereiro de 2021 e abril de 2022 vêm de **meses incompletos** (os dados começam em 08/02/2021 e terminam em 12/04/2022), não de queda real.
+![Faturamento mensal](graficos/q1_faturamento_mensal.png)
+

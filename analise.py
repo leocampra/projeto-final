@@ -190,3 +190,5 @@ plt.title("Faturamento mensal (pedidos concluídos)")
 plt.xlabel("Mês")
 plt.ylabel("Faturamento")
 mostrar_grafico("q1_faturamento_mensal.png")
+
+
