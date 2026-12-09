@@ -30,11 +30,12 @@ SELECT
     oi.quantity                         AS quantidade,
     oi.unit_price * oi.quantity         AS valor_item
 FROM co.order_items oi
-LEFT JOIN co.orders   o ON o.order_id = oi.order_id
+LEFT JOIN co.orders   o ON o.order_id   = oi.order_id
 LEFT JOIN co.products p ON p.product_id = oi.product_id
-LEFT JOIN co.stores   s ON s.store_id = o.store_id
+LEFT JOIN co.stores   s ON s.store_id   = o.store_id
 WHERE o.order_status = 'COMPLETE'
-ORDER BY oi.order_id, oi.line_item_id;
+ORDER BY oi.order_id, oi.line_item_id
+OFFSET 0 ROWS FETCH NEXT 250 ROWS ONLY;
 
 -- QUERY 2 — Estoque por loja física (com localização)
 -- Objetivo: analisar o estoque e a distribuição geográfica das lojas.
@@ -54,4 +55,5 @@ FROM co.inventory i
 LEFT JOIN co.stores   s ON s.store_id   = i.store_id
 LEFT JOIN co.products p ON p.product_id = i.product_id
 WHERE s.physical_address IS NOT NULL
-ORDER BY s.store_name, p.product_name;
+ORDER BY s.store_name, p.product_name
+OFFSET 0 ROWS FETCH NEXT 250 ROWS ONLY;

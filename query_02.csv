@@ -1,257 +1,521 @@
-"LOJA","LATITUDE","LONGITUDE","PRODUTO","PRECO_TABELA","ESTOQUE"
-"Bejing",40.0572,116.290061,"Boy's Coat (Blue)",10.24,5
-"Bejing",40.0572,116.290061,"Boy's Jeans (Black)",16.64,4
-"Bejing",40.0572,116.290061,"Boy's Pyjamas (Grey)",23.32,7
-"Bejing",40.0572,116.290061,"Boy's Shirt (White)",29.55,5
-"Bejing",40.0572,116.290061,"Boy's Socks (Grey)",19.16,7
-"Bejing",40.0572,116.290061,"Boy's Socks (White)",12.64,11
-"Bejing",40.0572,116.290061,"Boy's Sweater (Green)",44.17,6
-"Bejing",40.0572,116.290061,"Boy's Sweater (Red)",9.8,10
-"Bejing",40.0572,116.290061,"Boy's Trousers (Blue)",34.06,3
-"Bejing",40.0572,116.290061,"Girl's Coat (Blue)",13.09,3
-"Bejing",40.0572,116.290061,"Girl's Hoodie (White)",39.91,10
-"Bejing",40.0572,116.290061,"Girl's Pyjamas (Black)",8.66,1
-"Bejing",40.0572,116.290061,"Girl's Pyjamas (White)",39.78,17
-"Bejing",40.0572,116.290061,"Girl's Shorts (Green)",38.34,8
-"Bejing",40.0572,116.290061,"Girl's Shorts (Red)",38.28,4
-"Bejing",40.0572,116.290061,"Men's Coat (Red)",28.21,0
-"Bejing",40.0572,116.290061,"Men's Jeans (Grey)",27.64,5
-"Bejing",40.0572,116.290061,"Women's Jacket (Black)",14.34,14
-"Bejing",40.0572,116.290061,"Women's Jeans (Brown)",29.49,1
-"Bejing",40.0572,116.290061,"Women's Pyjamas (Grey)",28.59,6
-"Bejing",40.0572,116.290061,"Women's Trousers (Blue)",29.51,12
-"Berlin",52.5161,13.3873,"Boy's Coat (Brown)",21.16,5
-"Berlin",52.5161,13.3873,"Boy's Jeans (Blue)",22.98,4
-"Berlin",52.5161,13.3873,"Boy's Shirt (Black)",37.34,10
-"Berlin",52.5161,13.3873,"Boy's Shirt (White)",29.55,2
-"Berlin",52.5161,13.3873,"Boy's Shorts (Blue)",10.48,3
-"Berlin",52.5161,13.3873,"Boy's Socks (Black)",19.58,13
-"Berlin",52.5161,13.3873,"Boy's Socks (Grey)",19.16,2
-"Berlin",52.5161,13.3873,"Girl's Dress (Red)",49.12,6
-"Berlin",52.5161,13.3873,"Girl's Hoodie (White)",39.91,8
-"Berlin",52.5161,13.3873,"Girl's Pyjamas (Red)",11,8
-"Berlin",52.5161,13.3873,"Girl's Shorts (Green)",38.34,7
-"Berlin",52.5161,13.3873,"Girl's Shorts (Red)",38.28,2
-"Berlin",52.5161,13.3873,"Men's Pyjamas (Blue)",48.39,3
-"Berlin",52.5161,13.3873,"Men's Shorts (Black)",10.33,6
-"Berlin",52.5161,13.3873,"Women's Coat (Black)",31.68,3
-"Berlin",52.5161,13.3873,"Women's Dress (Black)",10.11,8
-"Berlin",52.5161,13.3873,"Women's Jacket (Blue)",37,9
-"Berlin",52.5161,13.3873,"Women's Jeans (Brown)",29.49,8
-"Berlin",52.5161,13.3873,"Women's Pyjamas (Grey)",28.59,13
-"Berlin",52.5161,13.3873,"Women's Shirt (Green)",16.67,2
-"Berlin",52.5161,13.3873,"Women's Skirt (Brown)",13.97,5
-"Berlin",52.5161,13.3873,"Women's Socks (Grey)",39.89,0
-"Berlin",52.5161,13.3873,"Women's Sweater (Brown)",24.46,2
-"Bucharest",44.43225,26.10626,"Boy's Coat (Brown)",21.16,6
-"Bucharest",44.43225,26.10626,"Boy's Hoodie (Grey)",26.14,4
-"Bucharest",44.43225,26.10626,"Boy's Jeans (Blue)",22.98,4
-"Bucharest",44.43225,26.10626,"Boy's Pyjamas (Grey)",23.32,6
-"Bucharest",44.43225,26.10626,"Boy's Shirt (Black)",37.34,9
-"Bucharest",44.43225,26.10626,"Boy's Shirt (White)",29.55,3
-"Bucharest",44.43225,26.10626,"Boy's Socks (Black)",19.58,2
-"Bucharest",44.43225,26.10626,"Boy's Socks (Grey)",19.16,6
-"Bucharest",44.43225,26.10626,"Boy's Trousers (Black)",39.32,8
-"Bucharest",44.43225,26.10626,"Boy's Trousers (White)",43.71,7
-"Bucharest",44.43225,26.10626,"Girl's Coat (Blue)",13.09,9
-"Bucharest",44.43225,26.10626,"Girl's Jeans (Grey)",48.75,4
-"Bucharest",44.43225,26.10626,"Girl's Pyjamas (Black)",8.66,0
-"Bucharest",44.43225,26.10626,"Girl's Pyjamas (White)",39.78,3
-"Bucharest",44.43225,26.10626,"Girl's Shorts (Green)",38.34,6
-"Bucharest",44.43225,26.10626,"Girl's Trousers (Red)",39.16,4
-"Bucharest",44.43225,26.10626,"Men's Coat (Red)",28.21,7
-"Bucharest",44.43225,26.10626,"Men's Hoodie (Red)",24.71,8
-"Bucharest",44.43225,26.10626,"Men's Jeans (Grey)",27.64,1
-"Bucharest",44.43225,26.10626,"Men's Shorts (Black)",10.33,3
-"Bucharest",44.43225,26.10626,"Women's Jacket (Blue)",37,4
-"Bucharest",44.43225,26.10626,"Women's Jeans (Red)",7.18,3
-"Bucharest",44.43225,26.10626,"Women's Skirt (Green)",5.65,9
-"Bucharest",44.43225,26.10626,"Women's Socks (Grey)",39.89,4
-"Bucharest",44.43225,26.10626,"Women's Trousers (Blue)",29.51,1
-"Buenos Aires",-34.61016,-58.362867,"Boy's Coat (Blue)",10.24,8
-"Buenos Aires",-34.61016,-58.362867,"Boy's Coat (Brown)",21.16,9
-"Buenos Aires",-34.61016,-58.362867,"Boy's Hoodie (Grey)",26.14,11
-"Buenos Aires",-34.61016,-58.362867,"Boy's Jeans (Black)",16.64,10
-"Buenos Aires",-34.61016,-58.362867,"Boy's Jeans (Blue)",22.98,3
-"Buenos Aires",-34.61016,-58.362867,"Boy's Shirt (Black)",37.34,8
-"Buenos Aires",-34.61016,-58.362867,"Boy's Shirt (White)",29.55,3
-"Buenos Aires",-34.61016,-58.362867,"Boy's Shorts (Blue)",10.48,5
-"Buenos Aires",-34.61016,-58.362867,"Boy's Socks (Black)",19.58,9
-"Buenos Aires",-34.61016,-58.362867,"Boy's Socks (Grey)",19.16,1
-"Buenos Aires",-34.61016,-58.362867,"Boy's Socks (White)",12.64,7
-"Buenos Aires",-34.61016,-58.362867,"Boy's Sweater (Green)",44.17,3
-"Buenos Aires",-34.61016,-58.362867,"Boy's Sweater (Red)",9.8,3
-"Buenos Aires",-34.61016,-58.362867,"Boy's Trousers (Black)",39.32,1
-"Buenos Aires",-34.61016,-58.362867,"Boy's Trousers (Blue)",34.06,1
-"Buenos Aires",-34.61016,-58.362867,"Boy's Trousers (White)",43.71,19
-"Buenos Aires",-34.61016,-58.362867,"Girl's Coat (Blue)",13.09,1
-"Buenos Aires",-34.61016,-58.362867,"Girl's Dress (Red)",49.12,9
-"Buenos Aires",-34.61016,-58.362867,"Girl's Hoodie (White)",39.91,9
-"Buenos Aires",-34.61016,-58.362867,"Girl's Jeans (Grey)",48.75,14
-"Buenos Aires",-34.61016,-58.362867,"Girl's Pyjamas (Black)",8.66,7
-"Buenos Aires",-34.61016,-58.362867,"Girl's Pyjamas (Red)",11,13
-"Buenos Aires",-34.61016,-58.362867,"Girl's Pyjamas (White)",39.78,16
-"Buenos Aires",-34.61016,-58.362867,"Girl's Shorts (Green)",38.34,10
-"Buenos Aires",-34.61016,-58.362867,"Girl's Shorts (Red)",38.28,2
-"Buenos Aires",-34.61016,-58.362867,"Girl's Trousers (Red)",39.16,3
-"Buenos Aires",-34.61016,-58.362867,"Men's Coat (Red)",28.21,5
-"Buenos Aires",-34.61016,-58.362867,"Men's Hoodie (Red)",24.71,8
-"Buenos Aires",-34.61016,-58.362867,"Men's Jeans (Grey)",27.64,8
-"Buenos Aires",-34.61016,-58.362867,"Men's Pyjamas (Blue)",48.39,16
-"Buenos Aires",-34.61016,-58.362867,"Men's Shorts (Black)",10.33,4
-"Buenos Aires",-34.61016,-58.362867,"Women's Coat (Black)",31.68,3
-"Buenos Aires",-34.61016,-58.362867,"Women's Dress (Black)",10.11,2
-"Buenos Aires",-34.61016,-58.362867,"Women's Jacket (Black)",14.34,7
-"Buenos Aires",-34.61016,-58.362867,"Women's Jacket (Blue)",37,8
-"Buenos Aires",-34.61016,-58.362867,"Women's Jeans (Brown)",29.49,0
-"Buenos Aires",-34.61016,-58.362867,"Women's Pyjamas (Grey)",28.59,4
-"Buenos Aires",-34.61016,-58.362867,"Women's Shirt (Green)",16.67,3
-"Buenos Aires",-34.61016,-58.362867,"Women's Skirt (Brown)",13.97,11
-"Buenos Aires",-34.61016,-58.362867,"Women's Skirt (Green)",5.65,8
-"Buenos Aires",-34.61016,-58.362867,"Women's Socks (Grey)",39.89,4
-"Buenos Aires",-34.61016,-58.362867,"Women's Sweater (Brown)",24.46,12
-"Buenos Aires",-34.61016,-58.362867,"Women's Trousers (Blue)",29.51,11
-"Chicago",41.878751,-87.636675,"Boy's Coat (Blue)",10.24,13
-"Chicago",41.878751,-87.636675,"Boy's Jeans (Black)",16.64,8
-"Chicago",41.878751,-87.636675,"Boy's Pyjamas (Grey)",23.32,4
-"Chicago",41.878751,-87.636675,"Boy's Shirt (White)",29.55,4
-"Chicago",41.878751,-87.636675,"Boy's Shorts (Blue)",10.48,10
-"Chicago",41.878751,-87.636675,"Boy's Socks (Grey)",19.16,1
-"Chicago",41.878751,-87.636675,"Boy's Socks (White)",12.64,7
-"Chicago",41.878751,-87.636675,"Boy's Sweater (Green)",44.17,7
-"Chicago",41.878751,-87.636675,"Boy's Sweater (Red)",9.8,18
-"Chicago",41.878751,-87.636675,"Boy's Trousers (Blue)",34.06,8
-"Chicago",41.878751,-87.636675,"Boy's Trousers (White)",43.71,7
-"Chicago",41.878751,-87.636675,"Girl's Coat (Blue)",13.09,2
-"Chicago",41.878751,-87.636675,"Girl's Jeans (Grey)",48.75,21
-"Chicago",41.878751,-87.636675,"Girl's Pyjamas (White)",39.78,8
-"Chicago",41.878751,-87.636675,"Girl's Trousers (Red)",39.16,12
-"Chicago",41.878751,-87.636675,"Men's Jeans (Grey)",27.64,3
-"Chicago",41.878751,-87.636675,"Women's Jacket (Black)",14.34,2
-"Chicago",41.878751,-87.636675,"Women's Jacket (Blue)",37,6
-"Chicago",41.878751,-87.636675,"Women's Jeans (Brown)",29.49,15
-"Chicago",41.878751,-87.636675,"Women's Jeans (Red)",7.18,0
-"Chicago",41.878751,-87.636675,"Women's Pyjamas (Grey)",28.59,12
-"Chicago",41.878751,-87.636675,"Women's Shirt (Green)",16.67,2
-"Chicago",41.878751,-87.636675,"Women's Trousers (Blue)",29.51,5
-"Johannesburg",-26.044222,28.094662,"Boy's Coat (Blue)",10.24,4
-"Johannesburg",-26.044222,28.094662,"Boy's Coat (Brown)",21.16,4
-"Johannesburg",-26.044222,28.094662,"Boy's Jeans (Black)",16.64,5
-"Johannesburg",-26.044222,28.094662,"Boy's Pyjamas (Grey)",23.32,3
-"Johannesburg",-26.044222,28.094662,"Boy's Shirt (White)",29.55,2
-"Johannesburg",-26.044222,28.094662,"Boy's Socks (Black)",19.58,20
-"Johannesburg",-26.044222,28.094662,"Boy's Socks (Grey)",19.16,4
-"Johannesburg",-26.044222,28.094662,"Boy's Socks (White)",12.64,5
-"Johannesburg",-26.044222,28.094662,"Boy's Sweater (Green)",44.17,10
-"Johannesburg",-26.044222,28.094662,"Boy's Sweater (Red)",9.8,3
-"Johannesburg",-26.044222,28.094662,"Boy's Trousers (Blue)",34.06,2
-"Johannesburg",-26.044222,28.094662,"Girl's Coat (Blue)",13.09,9
-"Johannesburg",-26.044222,28.094662,"Girl's Hoodie (White)",39.91,1
-"Johannesburg",-26.044222,28.094662,"Girl's Pyjamas (Black)",8.66,9
-"Johannesburg",-26.044222,28.094662,"Girl's Pyjamas (Red)",11,3
-"Johannesburg",-26.044222,28.094662,"Girl's Pyjamas (White)",39.78,8
-"Johannesburg",-26.044222,28.094662,"Girl's Shorts (Red)",38.28,5
-"Johannesburg",-26.044222,28.094662,"Men's Coat (Red)",28.21,3
-"Johannesburg",-26.044222,28.094662,"Men's Jeans (Grey)",27.64,1
-"Johannesburg",-26.044222,28.094662,"Men's Pyjamas (Blue)",48.39,2
-"Johannesburg",-26.044222,28.094662,"Women's Jacket (Black)",14.34,6
-"Johannesburg",-26.044222,28.094662,"Women's Jeans (Brown)",29.49,13
-"Johannesburg",-26.044222,28.094662,"Women's Pyjamas (Grey)",28.59,12
-"Johannesburg",-26.044222,28.094662,"Women's Trousers (Blue)",29.51,1
-"Lagos",6.42806,3.42199,"Boy's Coat (Brown)",21.16,3
-"Lagos",6.42806,3.42199,"Boy's Hoodie (Grey)",26.14,6
-"Lagos",6.42806,3.42199,"Boy's Jeans (Blue)",22.98,10
-"Lagos",6.42806,3.42199,"Boy's Shirt (Black)",37.34,1
-"Lagos",6.42806,3.42199,"Boy's Shirt (White)",29.55,6
-"Lagos",6.42806,3.42199,"Boy's Socks (Black)",19.58,11
-"Lagos",6.42806,3.42199,"Boy's Trousers (Black)",39.32,10
-"Lagos",6.42806,3.42199,"Boy's Trousers (White)",43.71,11
-"Lagos",6.42806,3.42199,"Girl's Coat (Blue)",13.09,9
-"Lagos",6.42806,3.42199,"Girl's Jeans (Grey)",48.75,1
-"Lagos",6.42806,3.42199,"Girl's Pyjamas (Black)",8.66,8
-"Lagos",6.42806,3.42199,"Girl's Trousers (Red)",39.16,5
-"Lagos",6.42806,3.42199,"Men's Coat (Red)",28.21,5
-"Lagos",6.42806,3.42199,"Men's Hoodie (Red)",24.71,6
-"Lagos",6.42806,3.42199,"Men's Shorts (Black)",10.33,0
-"Lagos",6.42806,3.42199,"Women's Dress (Black)",10.11,5
-"Lagos",6.42806,3.42199,"Women's Jeans (Red)",7.18,14
-"Lagos",6.42806,3.42199,"Women's Skirt (Green)",5.65,4
-"Lagos",6.42806,3.42199,"Women's Socks (Grey)",39.89,1
-"Lagos",6.42806,3.42199,"Women's Trousers (Blue)",29.51,0
-"London",51.519281,-0.087296,"Boy's Shirt (White)",29.55,13
-"Madrid",40.4929,-3.8737,"Boy's Coat (Brown)",21.16,11
-"Madrid",40.4929,-3.8737,"Boy's Shirt (Black)",37.34,12
-"Madrid",40.4929,-3.8737,"Boy's Shirt (White)",29.55,10
-"Madrid",40.4929,-3.8737,"Boy's Shorts (Blue)",10.48,0
-"Madrid",40.4929,-3.8737,"Boy's Socks (Black)",19.58,0
-"Madrid",40.4929,-3.8737,"Boy's Socks (Grey)",19.16,7
-"Madrid",40.4929,-3.8737,"Girl's Hoodie (White)",39.91,9
-"Madrid",40.4929,-3.8737,"Girl's Jeans (Grey)",48.75,7
-"Madrid",40.4929,-3.8737,"Girl's Shorts (Green)",38.34,2
-"Madrid",40.4929,-3.8737,"Girl's Shorts (Red)",38.28,3
-"Madrid",40.4929,-3.8737,"Men's Pyjamas (Blue)",48.39,1
-"Madrid",40.4929,-3.8737,"Men's Shorts (Black)",10.33,0
-"Madrid",40.4929,-3.8737,"Women's Jacket (Black)",14.34,3
-"Madrid",40.4929,-3.8737,"Women's Jacket (Blue)",37,3
-"Madrid",40.4929,-3.8737,"Women's Jeans (Brown)",29.49,0
-"Madrid",40.4929,-3.8737,"Women's Skirt (Brown)",13.97,5
-"Madrid",40.4929,-3.8737,"Women's Sweater (Brown)",24.46,9
-"Mexico City",19.428489,-99.205745,"Boy's Coat (Brown)",21.16,4
-"Mexico City",19.428489,-99.205745,"Boy's Shirt (Black)",37.34,10
-"Mexico City",19.428489,-99.205745,"Boy's Shirt (White)",29.55,2
-"Mexico City",19.428489,-99.205745,"Boy's Shorts (Blue)",10.48,0
-"Mexico City",19.428489,-99.205745,"Girl's Hoodie (White)",39.91,1
-"Mexico City",19.428489,-99.205745,"Girl's Jeans (Grey)",48.75,6
-"Mexico City",19.428489,-99.205745,"Girl's Shorts (Green)",38.34,5
-"Mexico City",19.428489,-99.205745,"Girl's Shorts (Red)",38.28,3
-"Mexico City",19.428489,-99.205745,"Men's Pyjamas (Blue)",48.39,12
-"Mexico City",19.428489,-99.205745,"Women's Jacket (Black)",14.34,7
-"Mexico City",19.428489,-99.205745,"Women's Skirt (Brown)",13.97,1
-"Mexico City",19.428489,-99.205745,"Women's Sweater (Brown)",24.46,3
-"Mumbai",19.069405,72.870143,"Boy's Coat (Blue)",10.24,2
-"Mumbai",19.069405,72.870143,"Boy's Coat (Brown)",21.16,10
-"Mumbai",19.069405,72.870143,"Boy's Hoodie (Grey)",26.14,5
-"Mumbai",19.069405,72.870143,"Boy's Jeans (Blue)",22.98,11
-"Mumbai",19.069405,72.870143,"Boy's Pyjamas (Grey)",23.32,9
-"Mumbai",19.069405,72.870143,"Boy's Shirt (Black)",37.34,4
-"Mumbai",19.069405,72.870143,"Boy's Shirt (White)",29.55,16
-"Mumbai",19.069405,72.870143,"Boy's Shorts (Blue)",10.48,7
-"Mumbai",19.069405,72.870143,"Boy's Socks (Black)",19.58,16
-"Mumbai",19.069405,72.870143,"Boy's Socks (White)",12.64,15
-"Mumbai",19.069405,72.870143,"Boy's Sweater (Green)",44.17,3
-"Mumbai",19.069405,72.870143,"Boy's Sweater (Red)",9.8,3
-"Mumbai",19.069405,72.870143,"Boy's Trousers (Blue)",34.06,2
-"Mumbai",19.069405,72.870143,"Boy's Trousers (White)",43.71,4
-"Mumbai",19.069405,72.870143,"Girl's Coat (Blue)",13.09,15
-"Mumbai",19.069405,72.870143,"Girl's Hoodie (White)",39.91,9
-"Mumbai",19.069405,72.870143,"Girl's Jeans (Grey)",48.75,1
-"Mumbai",19.069405,72.870143,"Girl's Pyjamas (Black)",8.66,6
-"Mumbai",19.069405,72.870143,"Girl's Pyjamas (White)",39.78,14
-"Mumbai",19.069405,72.870143,"Girl's Shorts (Green)",38.34,7
-"Mumbai",19.069405,72.870143,"Girl's Shorts (Red)",38.28,17
-"Mumbai",19.069405,72.870143,"Girl's Trousers (Red)",39.16,16
-"Mumbai",19.069405,72.870143,"Men's Coat (Red)",28.21,2
-"Mumbai",19.069405,72.870143,"Men's Hoodie (Red)",24.71,0
-"Mumbai",19.069405,72.870143,"Men's Pyjamas (Blue)",48.39,7
-"Mumbai",19.069405,72.870143,"Men's Shorts (Black)",10.33,2
-"Mumbai",19.069405,72.870143,"Women's Jacket (Black)",14.34,0
-"Mumbai",19.069405,72.870143,"Women's Jacket (Blue)",37,0
-"Mumbai",19.069405,72.870143,"Women's Jeans (Brown)",29.49,4
-"Mumbai",19.069405,72.870143,"Women's Jeans (Red)",7.18,9
-"Mumbai",19.069405,72.870143,"Women's Pyjamas (Grey)",28.59,5
-"Mumbai",19.069405,72.870143,"Women's Shirt (Green)",16.67,12
-"Mumbai",19.069405,72.870143,"Women's Skirt (Brown)",13.97,4
-"Mumbai",19.069405,72.870143,"Women's Skirt (Green)",5.65,0
-"Mumbai",19.069405,72.870143,"Women's Socks (Grey)",39.89,6
-"Mumbai",19.069405,72.870143,"Women's Sweater (Brown)",24.46,2
-"Mumbai",19.069405,72.870143,"Women's Trousers (Blue)",29.51,4
-"New Dehli",28.527693,77.220135,"Boy's Coat (Blue)",10.24,3
-"New Dehli",28.527693,77.220135,"Boy's Hoodie (Grey)",26.14,4
-"New Dehli",28.527693,77.220135,"Boy's Jeans (Black)",16.64,9
-"New Dehli",28.527693,77.220135,"Boy's Pyjamas (Grey)",23.32,8
-"New Dehli",28.527693,77.220135,"Boy's Shirt (White)",29.55,9
-"New Dehli",28.527693,77.220135,"Boy's Shorts (Blue)",10.48,6
-"New Dehli",28.527693,77.220135,"Boy's Socks (Grey)",19.16,10
-"New Dehli",28.527693,77.220135,"Boy's Socks (White)",12.64,0
-"New Dehli",28.527693,77.220135,"Boy's Sweater (Green)",44.17,12
-"New Dehli",28.527693,77.220135,"Boy's Sweater (Red)",9.8,8
+LOJA,LATITUDE,LONGITUDE,PRODUTO,PRECO_TABELA,ESTOQUE
+Bejing,40.0572,116.290061,Boy's Coat (Blue),10.24,5
+Bejing,40.0572,116.290061,Boy's Jeans (Black),16.64,4
+Bejing,40.0572,116.290061,Boy's Pyjamas (Grey),23.32,7
+Bejing,40.0572,116.290061,Boy's Shirt (White),29.55,5
+Bejing,40.0572,116.290061,Boy's Socks (Grey),19.16,7
+Bejing,40.0572,116.290061,Boy's Socks (White),12.64,11
+Bejing,40.0572,116.290061,Boy's Sweater (Green),44.17,6
+Bejing,40.0572,116.290061,Boy's Sweater (Red),9.8,10
+Bejing,40.0572,116.290061,Boy's Trousers (Blue),34.06,3
+Bejing,40.0572,116.290061,Girl's Coat (Blue),13.09,3
+Bejing,40.0572,116.290061,Girl's Hoodie (White),39.91,10
+Bejing,40.0572,116.290061,Girl's Pyjamas (Black),8.66,1
+Bejing,40.0572,116.290061,Girl's Pyjamas (White),39.78,17
+Bejing,40.0572,116.290061,Girl's Shorts (Green),38.34,8
+Bejing,40.0572,116.290061,Girl's Shorts (Red),38.28,4
+Bejing,40.0572,116.290061,Men's Coat (Red),28.21,0
+Bejing,40.0572,116.290061,Men's Jeans (Grey),27.64,5
+Bejing,40.0572,116.290061,Women's Jacket (Black),14.34,14
+Bejing,40.0572,116.290061,Women's Jeans (Brown),29.49,1
+Bejing,40.0572,116.290061,Women's Pyjamas (Grey),28.59,6
+Bejing,40.0572,116.290061,Women's Trousers (Blue),29.51,12
+Berlin,52.5161,13.3873,Boy's Coat (Brown),21.16,5
+Berlin,52.5161,13.3873,Boy's Jeans (Blue),22.98,4
+Berlin,52.5161,13.3873,Boy's Shirt (Black),37.34,10
+Berlin,52.5161,13.3873,Boy's Shirt (White),29.55,2
+Berlin,52.5161,13.3873,Boy's Shorts (Blue),10.48,3
+Berlin,52.5161,13.3873,Boy's Socks (Black),19.58,13
+Berlin,52.5161,13.3873,Boy's Socks (Grey),19.16,2
+Berlin,52.5161,13.3873,Girl's Dress (Red),49.12,6
+Berlin,52.5161,13.3873,Girl's Hoodie (White),39.91,8
+Berlin,52.5161,13.3873,Girl's Pyjamas (Red),11.0,8
+Berlin,52.5161,13.3873,Girl's Shorts (Green),38.34,7
+Berlin,52.5161,13.3873,Girl's Shorts (Red),38.28,2
+Berlin,52.5161,13.3873,Men's Pyjamas (Blue),48.39,3
+Berlin,52.5161,13.3873,Men's Shorts (Black),10.33,6
+Berlin,52.5161,13.3873,Women's Coat (Black),31.68,3
+Berlin,52.5161,13.3873,Women's Dress (Black),10.11,8
+Berlin,52.5161,13.3873,Women's Jacket (Blue),37.0,9
+Berlin,52.5161,13.3873,Women's Jeans (Brown),29.49,8
+Berlin,52.5161,13.3873,Women's Pyjamas (Grey),28.59,13
+Berlin,52.5161,13.3873,Women's Shirt (Green),16.67,2
+Berlin,52.5161,13.3873,Women's Skirt (Brown),13.97,5
+Berlin,52.5161,13.3873,Women's Socks (Grey),39.89,0
+Berlin,52.5161,13.3873,Women's Sweater (Brown),24.46,2
+Bucharest,44.43225,26.10626,Boy's Coat (Brown),21.16,6
+Bucharest,44.43225,26.10626,Boy's Hoodie (Grey),26.14,4
+Bucharest,44.43225,26.10626,Boy's Jeans (Blue),22.98,4
+Bucharest,44.43225,26.10626,Boy's Pyjamas (Grey),23.32,6
+Bucharest,44.43225,26.10626,Boy's Shirt (Black),37.34,9
+Bucharest,44.43225,26.10626,Boy's Shirt (White),29.55,3
+Bucharest,44.43225,26.10626,Boy's Socks (Black),19.58,2
+Bucharest,44.43225,26.10626,Boy's Socks (Grey),19.16,6
+Bucharest,44.43225,26.10626,Boy's Trousers (Black),39.32,8
+Bucharest,44.43225,26.10626,Boy's Trousers (White),43.71,7
+Bucharest,44.43225,26.10626,Girl's Coat (Blue),13.09,9
+Bucharest,44.43225,26.10626,Girl's Jeans (Grey),48.75,4
+Bucharest,44.43225,26.10626,Girl's Pyjamas (Black),8.66,0
+Bucharest,44.43225,26.10626,Girl's Pyjamas (White),39.78,3
+Bucharest,44.43225,26.10626,Girl's Shorts (Green),38.34,6
+Bucharest,44.43225,26.10626,Girl's Trousers (Red),39.16,4
+Bucharest,44.43225,26.10626,Men's Coat (Red),28.21,7
+Bucharest,44.43225,26.10626,Men's Hoodie (Red),24.71,8
+Bucharest,44.43225,26.10626,Men's Jeans (Grey),27.64,1
+Bucharest,44.43225,26.10626,Men's Shorts (Black),10.33,3
+Bucharest,44.43225,26.10626,Women's Jacket (Blue),37.0,4
+Bucharest,44.43225,26.10626,Women's Jeans (Red),7.18,3
+Bucharest,44.43225,26.10626,Women's Skirt (Green),5.65,9
+Bucharest,44.43225,26.10626,Women's Socks (Grey),39.89,4
+Bucharest,44.43225,26.10626,Women's Trousers (Blue),29.51,1
+Buenos Aires,-34.61016,-58.362867,Boy's Coat (Blue),10.24,8
+Buenos Aires,-34.61016,-58.362867,Boy's Coat (Brown),21.16,9
+Buenos Aires,-34.61016,-58.362867,Boy's Hoodie (Grey),26.14,11
+Buenos Aires,-34.61016,-58.362867,Boy's Jeans (Black),16.64,10
+Buenos Aires,-34.61016,-58.362867,Boy's Jeans (Blue),22.98,3
+Buenos Aires,-34.61016,-58.362867,Boy's Shirt (Black),37.34,8
+Buenos Aires,-34.61016,-58.362867,Boy's Shirt (White),29.55,3
+Buenos Aires,-34.61016,-58.362867,Boy's Shorts (Blue),10.48,5
+Buenos Aires,-34.61016,-58.362867,Boy's Socks (Black),19.58,9
+Buenos Aires,-34.61016,-58.362867,Boy's Socks (Grey),19.16,1
+Buenos Aires,-34.61016,-58.362867,Boy's Socks (White),12.64,7
+Buenos Aires,-34.61016,-58.362867,Boy's Sweater (Green),44.17,3
+Buenos Aires,-34.61016,-58.362867,Boy's Sweater (Red),9.8,3
+Buenos Aires,-34.61016,-58.362867,Boy's Trousers (Black),39.32,1
+Buenos Aires,-34.61016,-58.362867,Boy's Trousers (Blue),34.06,1
+Buenos Aires,-34.61016,-58.362867,Boy's Trousers (White),43.71,19
+Buenos Aires,-34.61016,-58.362867,Girl's Coat (Blue),13.09,1
+Buenos Aires,-34.61016,-58.362867,Girl's Dress (Red),49.12,9
+Buenos Aires,-34.61016,-58.362867,Girl's Hoodie (White),39.91,9
+Buenos Aires,-34.61016,-58.362867,Girl's Jeans (Grey),48.75,14
+Buenos Aires,-34.61016,-58.362867,Girl's Pyjamas (Black),8.66,7
+Buenos Aires,-34.61016,-58.362867,Girl's Pyjamas (Red),11.0,13
+Buenos Aires,-34.61016,-58.362867,Girl's Pyjamas (White),39.78,16
+Buenos Aires,-34.61016,-58.362867,Girl's Shorts (Green),38.34,10
+Buenos Aires,-34.61016,-58.362867,Girl's Shorts (Red),38.28,2
+Buenos Aires,-34.61016,-58.362867,Girl's Trousers (Red),39.16,3
+Buenos Aires,-34.61016,-58.362867,Men's Coat (Red),28.21,5
+Buenos Aires,-34.61016,-58.362867,Men's Hoodie (Red),24.71,8
+Buenos Aires,-34.61016,-58.362867,Men's Jeans (Grey),27.64,8
+Buenos Aires,-34.61016,-58.362867,Men's Pyjamas (Blue),48.39,16
+Buenos Aires,-34.61016,-58.362867,Men's Shorts (Black),10.33,4
+Buenos Aires,-34.61016,-58.362867,Women's Coat (Black),31.68,3
+Buenos Aires,-34.61016,-58.362867,Women's Dress (Black),10.11,2
+Buenos Aires,-34.61016,-58.362867,Women's Jacket (Black),14.34,7
+Buenos Aires,-34.61016,-58.362867,Women's Jacket (Blue),37.0,8
+Buenos Aires,-34.61016,-58.362867,Women's Jeans (Brown),29.49,0
+Buenos Aires,-34.61016,-58.362867,Women's Pyjamas (Grey),28.59,4
+Buenos Aires,-34.61016,-58.362867,Women's Shirt (Green),16.67,3
+Buenos Aires,-34.61016,-58.362867,Women's Skirt (Brown),13.97,11
+Buenos Aires,-34.61016,-58.362867,Women's Skirt (Green),5.65,8
+Buenos Aires,-34.61016,-58.362867,Women's Socks (Grey),39.89,4
+Buenos Aires,-34.61016,-58.362867,Women's Sweater (Brown),24.46,12
+Buenos Aires,-34.61016,-58.362867,Women's Trousers (Blue),29.51,11
+Chicago,41.878751,-87.636675,Boy's Coat (Blue),10.24,13
+Chicago,41.878751,-87.636675,Boy's Jeans (Black),16.64,8
+Chicago,41.878751,-87.636675,Boy's Pyjamas (Grey),23.32,4
+Chicago,41.878751,-87.636675,Boy's Shirt (White),29.55,4
+Chicago,41.878751,-87.636675,Boy's Shorts (Blue),10.48,10
+Chicago,41.878751,-87.636675,Boy's Socks (Grey),19.16,1
+Chicago,41.878751,-87.636675,Boy's Socks (White),12.64,7
+Chicago,41.878751,-87.636675,Boy's Sweater (Green),44.17,7
+Chicago,41.878751,-87.636675,Boy's Sweater (Red),9.8,18
+Chicago,41.878751,-87.636675,Boy's Trousers (Blue),34.06,8
+Chicago,41.878751,-87.636675,Boy's Trousers (White),43.71,7
+Chicago,41.878751,-87.636675,Girl's Coat (Blue),13.09,2
+Chicago,41.878751,-87.636675,Girl's Jeans (Grey),48.75,21
+Chicago,41.878751,-87.636675,Girl's Pyjamas (White),39.78,8
+Chicago,41.878751,-87.636675,Girl's Trousers (Red),39.16,12
+Chicago,41.878751,-87.636675,Men's Jeans (Grey),27.64,3
+Chicago,41.878751,-87.636675,Women's Jacket (Black),14.34,2
+Chicago,41.878751,-87.636675,Women's Jacket (Blue),37.0,6
+Chicago,41.878751,-87.636675,Women's Jeans (Brown),29.49,15
+Chicago,41.878751,-87.636675,Women's Jeans (Red),7.18,0
+Chicago,41.878751,-87.636675,Women's Pyjamas (Grey),28.59,12
+Chicago,41.878751,-87.636675,Women's Shirt (Green),16.67,2
+Chicago,41.878751,-87.636675,Women's Trousers (Blue),29.51,5
+Johannesburg,-26.044222,28.094662,Boy's Coat (Blue),10.24,4
+Johannesburg,-26.044222,28.094662,Boy's Coat (Brown),21.16,4
+Johannesburg,-26.044222,28.094662,Boy's Jeans (Black),16.64,5
+Johannesburg,-26.044222,28.094662,Boy's Pyjamas (Grey),23.32,3
+Johannesburg,-26.044222,28.094662,Boy's Shirt (White),29.55,2
+Johannesburg,-26.044222,28.094662,Boy's Socks (Black),19.58,20
+Johannesburg,-26.044222,28.094662,Boy's Socks (Grey),19.16,4
+Johannesburg,-26.044222,28.094662,Boy's Socks (White),12.64,5
+Johannesburg,-26.044222,28.094662,Boy's Sweater (Green),44.17,10
+Johannesburg,-26.044222,28.094662,Boy's Sweater (Red),9.8,3
+Johannesburg,-26.044222,28.094662,Boy's Trousers (Blue),34.06,2
+Johannesburg,-26.044222,28.094662,Girl's Coat (Blue),13.09,9
+Johannesburg,-26.044222,28.094662,Girl's Hoodie (White),39.91,1
+Johannesburg,-26.044222,28.094662,Girl's Pyjamas (Black),8.66,9
+Johannesburg,-26.044222,28.094662,Girl's Pyjamas (Red),11.0,3
+Johannesburg,-26.044222,28.094662,Girl's Pyjamas (White),39.78,8
+Johannesburg,-26.044222,28.094662,Girl's Shorts (Red),38.28,5
+Johannesburg,-26.044222,28.094662,Men's Coat (Red),28.21,3
+Johannesburg,-26.044222,28.094662,Men's Jeans (Grey),27.64,1
+Johannesburg,-26.044222,28.094662,Men's Pyjamas (Blue),48.39,2
+Johannesburg,-26.044222,28.094662,Women's Jacket (Black),14.34,6
+Johannesburg,-26.044222,28.094662,Women's Jeans (Brown),29.49,13
+Johannesburg,-26.044222,28.094662,Women's Pyjamas (Grey),28.59,12
+Johannesburg,-26.044222,28.094662,Women's Trousers (Blue),29.51,1
+Lagos,6.42806,3.42199,Boy's Coat (Brown),21.16,3
+Lagos,6.42806,3.42199,Boy's Hoodie (Grey),26.14,6
+Lagos,6.42806,3.42199,Boy's Jeans (Blue),22.98,10
+Lagos,6.42806,3.42199,Boy's Shirt (Black),37.34,1
+Lagos,6.42806,3.42199,Boy's Shirt (White),29.55,6
+Lagos,6.42806,3.42199,Boy's Socks (Black),19.58,11
+Lagos,6.42806,3.42199,Boy's Trousers (Black),39.32,10
+Lagos,6.42806,3.42199,Boy's Trousers (White),43.71,11
+Lagos,6.42806,3.42199,Girl's Coat (Blue),13.09,9
+Lagos,6.42806,3.42199,Girl's Jeans (Grey),48.75,1
+Lagos,6.42806,3.42199,Girl's Pyjamas (Black),8.66,8
+Lagos,6.42806,3.42199,Girl's Trousers (Red),39.16,5
+Lagos,6.42806,3.42199,Men's Coat (Red),28.21,5
+Lagos,6.42806,3.42199,Men's Hoodie (Red),24.71,6
+Lagos,6.42806,3.42199,Men's Shorts (Black),10.33,0
+Lagos,6.42806,3.42199,Women's Dress (Black),10.11,5
+Lagos,6.42806,3.42199,Women's Jeans (Red),7.18,14
+Lagos,6.42806,3.42199,Women's Skirt (Green),5.65,4
+Lagos,6.42806,3.42199,Women's Socks (Grey),39.89,1
+Lagos,6.42806,3.42199,Women's Trousers (Blue),29.51,0
+London,51.519281,-0.087296,Boy's Shirt (White),29.55,13
+Madrid,40.4929,-3.8737,Boy's Coat (Brown),21.16,11
+Madrid,40.4929,-3.8737,Boy's Shirt (Black),37.34,12
+Madrid,40.4929,-3.8737,Boy's Shirt (White),29.55,10
+Madrid,40.4929,-3.8737,Boy's Shorts (Blue),10.48,0
+Madrid,40.4929,-3.8737,Boy's Socks (Black),19.58,0
+Madrid,40.4929,-3.8737,Boy's Socks (Grey),19.16,7
+Madrid,40.4929,-3.8737,Girl's Hoodie (White),39.91,9
+Madrid,40.4929,-3.8737,Girl's Jeans (Grey),48.75,7
+Madrid,40.4929,-3.8737,Girl's Shorts (Green),38.34,2
+Madrid,40.4929,-3.8737,Girl's Shorts (Red),38.28,3
+Madrid,40.4929,-3.8737,Men's Pyjamas (Blue),48.39,1
+Madrid,40.4929,-3.8737,Men's Shorts (Black),10.33,0
+Madrid,40.4929,-3.8737,Women's Jacket (Black),14.34,3
+Madrid,40.4929,-3.8737,Women's Jacket (Blue),37.0,3
+Madrid,40.4929,-3.8737,Women's Jeans (Brown),29.49,0
+Madrid,40.4929,-3.8737,Women's Skirt (Brown),13.97,5
+Madrid,40.4929,-3.8737,Women's Sweater (Brown),24.46,9
+Mexico City,19.428489,-99.205745,Boy's Coat (Brown),21.16,4
+Mexico City,19.428489,-99.205745,Boy's Shirt (Black),37.34,10
+Mexico City,19.428489,-99.205745,Boy's Shirt (White),29.55,2
+Mexico City,19.428489,-99.205745,Boy's Shorts (Blue),10.48,0
+Mexico City,19.428489,-99.205745,Girl's Hoodie (White),39.91,1
+Mexico City,19.428489,-99.205745,Girl's Jeans (Grey),48.75,6
+Mexico City,19.428489,-99.205745,Girl's Shorts (Green),38.34,5
+Mexico City,19.428489,-99.205745,Girl's Shorts (Red),38.28,3
+Mexico City,19.428489,-99.205745,Men's Pyjamas (Blue),48.39,12
+Mexico City,19.428489,-99.205745,Women's Jacket (Black),14.34,7
+Mexico City,19.428489,-99.205745,Women's Skirt (Brown),13.97,1
+Mexico City,19.428489,-99.205745,Women's Sweater (Brown),24.46,3
+Mumbai,19.069405,72.870143,Boy's Coat (Blue),10.24,2
+Mumbai,19.069405,72.870143,Boy's Coat (Brown),21.16,10
+Mumbai,19.069405,72.870143,Boy's Hoodie (Grey),26.14,5
+Mumbai,19.069405,72.870143,Boy's Jeans (Blue),22.98,11
+Mumbai,19.069405,72.870143,Boy's Pyjamas (Grey),23.32,9
+Mumbai,19.069405,72.870143,Boy's Shirt (Black),37.34,4
+Mumbai,19.069405,72.870143,Boy's Shirt (White),29.55,16
+Mumbai,19.069405,72.870143,Boy's Shorts (Blue),10.48,7
+Mumbai,19.069405,72.870143,Boy's Socks (Black),19.58,16
+Mumbai,19.069405,72.870143,Boy's Socks (White),12.64,15
+Mumbai,19.069405,72.870143,Boy's Sweater (Green),44.17,3
+Mumbai,19.069405,72.870143,Boy's Sweater (Red),9.8,3
+Mumbai,19.069405,72.870143,Boy's Trousers (Blue),34.06,2
+Mumbai,19.069405,72.870143,Boy's Trousers (White),43.71,4
+Mumbai,19.069405,72.870143,Girl's Coat (Blue),13.09,15
+Mumbai,19.069405,72.870143,Girl's Hoodie (White),39.91,9
+Mumbai,19.069405,72.870143,Girl's Jeans (Grey),48.75,1
+Mumbai,19.069405,72.870143,Girl's Pyjamas (Black),8.66,6
+Mumbai,19.069405,72.870143,Girl's Pyjamas (White),39.78,14
+Mumbai,19.069405,72.870143,Girl's Shorts (Green),38.34,7
+Mumbai,19.069405,72.870143,Girl's Shorts (Red),38.28,17
+Mumbai,19.069405,72.870143,Girl's Trousers (Red),39.16,16
+Mumbai,19.069405,72.870143,Men's Coat (Red),28.21,2
+Mumbai,19.069405,72.870143,Men's Hoodie (Red),24.71,0
+Mumbai,19.069405,72.870143,Men's Pyjamas (Blue),48.39,7
+Mumbai,19.069405,72.870143,Men's Shorts (Black),10.33,2
+Mumbai,19.069405,72.870143,Women's Jacket (Black),14.34,0
+Mumbai,19.069405,72.870143,Women's Jacket (Blue),37.0,0
+Mumbai,19.069405,72.870143,Women's Jeans (Brown),29.49,4
+Mumbai,19.069405,72.870143,Women's Jeans (Red),7.18,9
+Mumbai,19.069405,72.870143,Women's Pyjamas (Grey),28.59,5
+Mumbai,19.069405,72.870143,Women's Shirt (Green),16.67,12
+Mumbai,19.069405,72.870143,Women's Skirt (Brown),13.97,4
+Mumbai,19.069405,72.870143,Women's Skirt (Green),5.65,0
+Mumbai,19.069405,72.870143,Women's Socks (Grey),39.89,6
+Mumbai,19.069405,72.870143,Women's Sweater (Brown),24.46,2
+Mumbai,19.069405,72.870143,Women's Trousers (Blue),29.51,4
+New Dehli,28.527693,77.220135,Boy's Coat (Blue),10.24,3
+New Dehli,28.527693,77.220135,Boy's Hoodie (Grey),26.14,4
+New Dehli,28.527693,77.220135,Boy's Jeans (Black),16.64,9
+New Dehli,28.527693,77.220135,Boy's Pyjamas (Grey),23.32,8
+Vienna,48.231838,16.412798,Boy's Socks (Grey),19.16,11
+Vienna,48.231838,16.412798,Boy's Socks (White),12.64,3
+Vienna,48.231838,16.412798,Boy's Sweater (Green),44.17,3
+Vienna,48.231838,16.412798,Boy's Sweater (Red),9.8,15
+Vienna,48.231838,16.412798,Boy's Trousers (Blue),34.06,7
+Vienna,48.231838,16.412798,Girl's Coat (Blue),13.09,5
+Vienna,48.231838,16.412798,Girl's Hoodie (White),39.91,5
+Vienna,48.231838,16.412798,Girl's Pyjamas (White),39.78,7
+Vienna,48.231838,16.412798,Men's Hoodie (Red),24.71,0
+Vienna,48.231838,16.412798,Men's Jeans (Grey),27.64,3
+Vienna,48.231838,16.412798,Men's Pyjamas (Blue),48.39,9
+Vienna,48.231838,16.412798,Women's Coat (Black),31.68,6
+Vienna,48.231838,16.412798,Women's Dress (Black),10.11,8
+Vienna,48.231838,16.412798,Women's Jacket (Black),14.34,2
+Vienna,48.231838,16.412798,Women's Jeans (Brown),29.49,11
+Vienna,48.231838,16.412798,Women's Pyjamas (Grey),28.59,7
+Vienna,48.231838,16.412798,Women's Shirt (Green),16.67,14
+Vienna,48.231838,16.412798,Women's Skirt (Brown),13.97,9
+Vienna,48.231838,16.412798,Women's Socks (Grey),39.89,7
+Vienna,48.231838,16.412798,Women's Trousers (Blue),29.51,8
+New Dehli,28.527693,77.220135,Boy's Shirt (White),29.55,9
+New Dehli,28.527693,77.220135,Boy's Shorts (Blue),10.48,6
+New Dehli,28.527693,77.220135,Boy's Socks (Grey),19.16,10
+New Dehli,28.527693,77.220135,Boy's Socks (White),12.64,0
+New Dehli,28.527693,77.220135,Boy's Sweater (Green),44.17,12
+New Dehli,28.527693,77.220135,Boy's Sweater (Red),9.8,8
+New Dehli,28.527693,77.220135,Boy's Trousers (Blue),34.06,1
+New Dehli,28.527693,77.220135,Boy's Trousers (White),43.71,3
+New Dehli,28.527693,77.220135,Girl's Coat (Blue),13.09,8
+New Dehli,28.527693,77.220135,Girl's Jeans (Grey),48.75,5
+New Dehli,28.527693,77.220135,Girl's Pyjamas (White),39.78,5
+New Dehli,28.527693,77.220135,Girl's Trousers (Red),39.16,0
+New Dehli,28.527693,77.220135,Men's Jeans (Grey),27.64,4
+New Dehli,28.527693,77.220135,Women's Coat (Black),31.68,0
+New Dehli,28.527693,77.220135,Women's Jacket (Black),14.34,12
+New Dehli,28.527693,77.220135,Women's Jacket (Blue),37.0,1
+New Dehli,28.527693,77.220135,Women's Jeans (Brown),29.49,2
+New Dehli,28.527693,77.220135,Women's Pyjamas (Grey),28.59,7
+New Dehli,28.527693,77.220135,Women's Skirt (Brown),13.97,6
+New Dehli,28.527693,77.220135,Women's Sweater (Brown),24.46,13
+New Dehli,28.527693,77.220135,Women's Trousers (Blue),29.51,4
+New York City,40.745216,-73.980518,Boy's Coat (Blue),10.24,8
+New York City,40.745216,-73.980518,Boy's Coat (Brown),21.16,6
+New York City,40.745216,-73.980518,Boy's Hoodie (Grey),26.14,7
+New York City,40.745216,-73.980518,Boy's Jeans (Black),16.64,3
+New York City,40.745216,-73.980518,Boy's Jeans (Blue),22.98,7
+New York City,40.745216,-73.980518,Boy's Pyjamas (Grey),23.32,7
+New York City,40.745216,-73.980518,Boy's Shirt (Black),37.34,13
+New York City,40.745216,-73.980518,Boy's Shirt (White),29.55,3
+New York City,40.745216,-73.980518,Boy's Shorts (Blue),10.48,1
+New York City,40.745216,-73.980518,Boy's Socks (Black),19.58,2
+New York City,40.745216,-73.980518,Boy's Socks (Grey),19.16,3
+New York City,40.745216,-73.980518,Boy's Socks (White),12.64,6
+New York City,40.745216,-73.980518,Boy's Sweater (Green),44.17,6
+New York City,40.745216,-73.980518,Boy's Sweater (Red),9.8,6
+New York City,40.745216,-73.980518,Boy's Trousers (Black),39.32,5
+New York City,40.745216,-73.980518,Boy's Trousers (Blue),34.06,14
+New York City,40.745216,-73.980518,Boy's Trousers (White),43.71,12
+New York City,40.745216,-73.980518,Girl's Coat (Blue),13.09,3
+New York City,40.745216,-73.980518,Girl's Hoodie (White),39.91,7
+New York City,40.745216,-73.980518,Girl's Jeans (Grey),48.75,2
+New York City,40.745216,-73.980518,Girl's Pyjamas (Black),8.66,7
+New York City,40.745216,-73.980518,Girl's Pyjamas (White),39.78,4
+New York City,40.745216,-73.980518,Girl's Shorts (Green),38.34,14
+New York City,40.745216,-73.980518,Girl's Shorts (Red),38.28,9
+New York City,40.745216,-73.980518,Girl's Trousers (Red),39.16,11
+New York City,40.745216,-73.980518,Men's Coat (Red),28.21,0
+New York City,40.745216,-73.980518,Men's Hoodie (Red),24.71,8
+New York City,40.745216,-73.980518,Men's Pyjamas (Blue),48.39,7
+New York City,40.745216,-73.980518,Men's Shorts (Black),10.33,6
+New York City,40.745216,-73.980518,Women's Jacket (Black),14.34,7
+New York City,40.745216,-73.980518,Women's Jacket (Blue),37.0,5
+New York City,40.745216,-73.980518,Women's Jeans (Brown),29.49,4
+New York City,40.745216,-73.980518,Women's Jeans (Red),7.18,9
+New York City,40.745216,-73.980518,Women's Pyjamas (Grey),28.59,0
+New York City,40.745216,-73.980518,Women's Shirt (Green),16.67,13
+New York City,40.745216,-73.980518,Women's Skirt (Brown),13.97,7
+New York City,40.745216,-73.980518,Women's Skirt (Green),5.65,6
+New York City,40.745216,-73.980518,Women's Socks (Grey),39.89,14
+New York City,40.745216,-73.980518,Women's Sweater (Brown),24.46,9
+New York City,40.745216,-73.980518,Women's Trousers (Blue),29.51,2
+Perth,-31.953715,115.851645,Boy's Coat (Blue),10.24,9
+Perth,-31.953715,115.851645,Boy's Coat (Brown),21.16,2
+Perth,-31.953715,115.851645,Boy's Hoodie (Grey),26.14,4
+Perth,-31.953715,115.851645,Boy's Shirt (Black),37.34,4
+Perth,-31.953715,115.851645,Boy's Shirt (White),29.55,6
+Perth,-31.953715,115.851645,Boy's Socks (White),12.64,1
+Perth,-31.953715,115.851645,Boy's Sweater (Red),9.8,14
+Perth,-31.953715,115.851645,Girl's Coat (Blue),13.09,1
+Perth,-31.953715,115.851645,Girl's Pyjamas (White),39.78,22
+Perth,-31.953715,115.851645,Men's Shorts (Black),10.33,9
+Perth,-31.953715,115.851645,Women's Jacket (Black),14.34,11
+Perth,-31.953715,115.851645,Women's Jeans (Brown),29.49,0
+Perth,-31.953715,115.851645,Women's Pyjamas (Grey),28.59,14
+Perth,-31.953715,115.851645,Women's Skirt (Brown),13.97,13
+Perth,-31.953715,115.851645,Women's Sweater (Brown),24.46,1
+San Francisco,37.529395,-122.267237,Boy's Coat (Brown),21.16,0
+San Francisco,37.529395,-122.267237,Boy's Shirt (Black),37.34,4
+San Francisco,37.529395,-122.267237,Boy's Shirt (White),29.55,9
+San Francisco,37.529395,-122.267237,Boy's Shorts (Blue),10.48,3
+San Francisco,37.529395,-122.267237,Boy's Sweater (Green),44.17,1
+San Francisco,37.529395,-122.267237,Boy's Trousers (Black),39.32,6
+San Francisco,37.529395,-122.267237,Girl's Coat (Blue),13.09,11
+San Francisco,37.529395,-122.267237,Girl's Dress (Red),49.12,2
+San Francisco,37.529395,-122.267237,Girl's Hoodie (White),39.91,9
+San Francisco,37.529395,-122.267237,Girl's Pyjamas (Red),11.0,2
+San Francisco,37.529395,-122.267237,Girl's Shorts (Green),38.34,8
+San Francisco,37.529395,-122.267237,Girl's Shorts (Red),38.28,4
+San Francisco,37.529395,-122.267237,Men's Pyjamas (Blue),48.39,1
+San Francisco,37.529395,-122.267237,Men's Shorts (Black),10.33,6
+San Francisco,37.529395,-122.267237,Women's Coat (Black),31.68,13
+San Francisco,37.529395,-122.267237,Women's Dress (Black),10.11,6
+San Francisco,37.529395,-122.267237,Women's Jacket (Blue),37.0,12
+San Francisco,37.529395,-122.267237,Women's Shirt (Green),16.67,5
+San Francisco,37.529395,-122.267237,Women's Skirt (Brown),13.97,1
+San Francisco,37.529395,-122.267237,Women's Skirt (Green),5.65,15
+San Francisco,37.529395,-122.267237,Women's Socks (Grey),39.89,5
+San Francisco,37.529395,-122.267237,Women's Sweater (Brown),24.46,0
+San Francisco,37.529395,-122.267237,Women's Trousers (Blue),29.51,10
+Seattle,47.6053,-122.33221,Boy's Coat (Brown),21.16,3
+Seattle,47.6053,-122.33221,Boy's Jeans (Blue),22.98,2
+Seattle,47.6053,-122.33221,Boy's Shirt (Black),37.34,1
+Seattle,47.6053,-122.33221,Boy's Shirt (White),29.55,1
+Seattle,47.6053,-122.33221,Boy's Shorts (Blue),10.48,3
+Seattle,47.6053,-122.33221,Boy's Sweater (Green),44.17,2
+Seattle,47.6053,-122.33221,Girl's Dress (Red),49.12,1
+Seattle,47.6053,-122.33221,Girl's Hoodie (White),39.91,8
+Seattle,47.6053,-122.33221,Girl's Pyjamas (Red),11.0,8
+Seattle,47.6053,-122.33221,Girl's Shorts (Green),38.34,1
+Seattle,47.6053,-122.33221,Girl's Shorts (Red),38.28,12
+Seattle,47.6053,-122.33221,Men's Pyjamas (Blue),48.39,6
+Seattle,47.6053,-122.33221,Women's Coat (Black),31.68,1
+Seattle,47.6053,-122.33221,Women's Dress (Black),10.11,2
+Seattle,47.6053,-122.33221,Women's Jacket (Blue),37.0,3
+Seattle,47.6053,-122.33221,Women's Jeans (Brown),29.49,6
+Seattle,47.6053,-122.33221,Women's Pyjamas (Grey),28.59,3
+Seattle,47.6053,-122.33221,Women's Shirt (Green),16.67,8
+Seattle,47.6053,-122.33221,Women's Skirt (Brown),13.97,8
+Seattle,47.6053,-122.33221,Women's Skirt (Green),5.65,4
+Seattle,47.6053,-122.33221,Women's Socks (Grey),39.89,6
+Seattle,47.6053,-122.33221,Women's Sweater (Brown),24.46,1
+Sydney,-33.797279,151.143826,Boy's Coat (Blue),10.24,1
+Sydney,-33.797279,151.143826,Boy's Hoodie (Grey),26.14,3
+Sydney,-33.797279,151.143826,Boy's Jeans (Black),16.64,2
+Sydney,-33.797279,151.143826,Boy's Pyjamas (Grey),23.32,10
+Sydney,-33.797279,151.143826,Boy's Shirt (White),29.55,10
+Sydney,-33.797279,151.143826,Boy's Socks (Grey),19.16,1
+Sydney,-33.797279,151.143826,Boy's Socks (White),12.64,2
+Sydney,-33.797279,151.143826,Boy's Sweater (Green),44.17,9
+Sydney,-33.797279,151.143826,Boy's Sweater (Red),9.8,10
+Sydney,-33.797279,151.143826,Boy's Trousers (Blue),34.06,4
+Sydney,-33.797279,151.143826,Girl's Coat (Blue),13.09,10
+Sydney,-33.797279,151.143826,Girl's Hoodie (White),39.91,25
+Sydney,-33.797279,151.143826,Girl's Pyjamas (Black),8.66,7
+Sydney,-33.797279,151.143826,Girl's Pyjamas (White),39.78,8
+Sydney,-33.797279,151.143826,Girl's Shorts (Red),38.28,2
+Sydney,-33.797279,151.143826,Men's Coat (Red),28.21,12
+Sydney,-33.797279,151.143826,Men's Jeans (Grey),27.64,1
+Sydney,-33.797279,151.143826,Women's Coat (Black),31.68,12
+Sydney,-33.797279,151.143826,Women's Jacket (Black),14.34,10
+Sydney,-33.797279,151.143826,Women's Jeans (Brown),29.49,9
+Sydney,-33.797279,151.143826,Women's Pyjamas (Grey),28.59,5
+Sydney,-33.797279,151.143826,Women's Skirt (Brown),13.97,7
+Sydney,-33.797279,151.143826,Women's Sweater (Brown),24.46,6
+Sydney,-33.797279,151.143826,Women's Trousers (Blue),29.51,6
+São Paulo,-23.5475,-46.63611,Boy's Hoodie (Grey),26.14,4
+São Paulo,-23.5475,-46.63611,Boy's Jeans (Blue),22.98,5
+São Paulo,-23.5475,-46.63611,Boy's Shirt (White),29.55,6
+São Paulo,-23.5475,-46.63611,Boy's Socks (Black),19.58,11
+São Paulo,-23.5475,-46.63611,Boy's Trousers (Black),39.32,5
+São Paulo,-23.5475,-46.63611,Boy's Trousers (White),43.71,4
+São Paulo,-23.5475,-46.63611,Girl's Jeans (Grey),48.75,5
+São Paulo,-23.5475,-46.63611,Girl's Pyjamas (Black),8.66,7
+São Paulo,-23.5475,-46.63611,Girl's Shorts (Red),38.28,3
+São Paulo,-23.5475,-46.63611,Girl's Trousers (Red),39.16,2
+São Paulo,-23.5475,-46.63611,Men's Coat (Red),28.21,6
+São Paulo,-23.5475,-46.63611,Men's Hoodie (Red),24.71,8
+São Paulo,-23.5475,-46.63611,Men's Jeans (Grey),27.64,2
+São Paulo,-23.5475,-46.63611,Men's Pyjamas (Blue),48.39,17
+São Paulo,-23.5475,-46.63611,Men's Shorts (Black),10.33,3
+São Paulo,-23.5475,-46.63611,Women's Coat (Black),31.68,8
+São Paulo,-23.5475,-46.63611,Women's Jeans (Brown),29.49,10
+São Paulo,-23.5475,-46.63611,Women's Jeans (Red),7.18,5
+São Paulo,-23.5475,-46.63611,Women's Pyjamas (Grey),28.59,9
+São Paulo,-23.5475,-46.63611,Women's Shirt (Green),16.67,6
+São Paulo,-23.5475,-46.63611,Women's Skirt (Green),5.65,14
+São Paulo,-23.5475,-46.63611,Women's Socks (Grey),39.89,2
+Tel Aviv,32.100664,34.862138,Boy's Coat (Blue),10.24,2
+Tel Aviv,32.100664,34.862138,Boy's Jeans (Black),16.64,1
+Tel Aviv,32.100664,34.862138,Boy's Jeans (Blue),22.98,14
+Tel Aviv,32.100664,34.862138,Boy's Pyjamas (Grey),23.32,10
+Tel Aviv,32.100664,34.862138,Boy's Shirt (White),29.55,15
+Tel Aviv,32.100664,34.862138,Boy's Socks (Grey),19.16,4
+Tel Aviv,32.100664,34.862138,Boy's Socks (White),12.64,9
+Tel Aviv,32.100664,34.862138,Boy's Sweater (Green),44.17,12
+Tel Aviv,32.100664,34.862138,Boy's Sweater (Red),9.8,1
+Tel Aviv,32.100664,34.862138,Boy's Trousers (Blue),34.06,1
+Tel Aviv,32.100664,34.862138,Girl's Coat (Blue),13.09,21
+Tel Aviv,32.100664,34.862138,Girl's Pyjamas (White),39.78,2
+Tel Aviv,32.100664,34.862138,Girl's Shorts (Green),38.34,4
+Tel Aviv,32.100664,34.862138,Men's Coat (Red),28.21,0
+Tel Aviv,32.100664,34.862138,Men's Jeans (Grey),27.64,0
+Tel Aviv,32.100664,34.862138,Men's Pyjamas (Blue),48.39,7
+Tel Aviv,32.100664,34.862138,Women's Coat (Black),31.68,1
+Tel Aviv,32.100664,34.862138,Women's Jacket (Black),14.34,7
+Tel Aviv,32.100664,34.862138,Women's Jeans (Brown),29.49,2
+Tel Aviv,32.100664,34.862138,Women's Pyjamas (Grey),28.59,4
+Tel Aviv,32.100664,34.862138,Women's Shirt (Green),16.67,6
+Tel Aviv,32.100664,34.862138,Women's Socks (Grey),39.89,9
+Tel Aviv,32.100664,34.862138,Women's Trousers (Blue),29.51,2
+Tokyo,35.671534,139.718584,Boy's Coat (Blue),10.24,3
+Tokyo,35.671534,139.718584,Boy's Shirt (Black),37.34,8
+Tokyo,35.671534,139.718584,Boy's Shirt (White),29.55,7
+Tokyo,35.671534,139.718584,Boy's Socks (White),12.64,5
+Tokyo,35.671534,139.718584,Boy's Sweater (Red),9.8,9
+Tokyo,35.671534,139.718584,Girl's Coat (Blue),13.09,14
+Tokyo,35.671534,139.718584,Girl's Pyjamas (White),39.78,5
+Tokyo,35.671534,139.718584,Girl's Shorts (Green),38.34,11
+Tokyo,35.671534,139.718584,Men's Coat (Red),28.21,12
+Tokyo,35.671534,139.718584,Men's Shorts (Black),10.33,10
+Tokyo,35.671534,139.718584,Women's Jacket (Black),14.34,5
+Tokyo,35.671534,139.718584,Women's Jeans (Brown),29.49,4
+Tokyo,35.671534,139.718584,Women's Pyjamas (Grey),28.59,6
+Utrecht,52.103263,5.061644,Boy's Coat (Blue),10.24,8
+Utrecht,52.103263,5.061644,Boy's Coat (Brown),21.16,2
+Utrecht,52.103263,5.061644,Boy's Hoodie (Grey),26.14,0
+Utrecht,52.103263,5.061644,Boy's Jeans (Black),16.64,6
+Utrecht,52.103263,5.061644,Boy's Pyjamas (Grey),23.32,4
+Utrecht,52.103263,5.061644,Boy's Shirt (Black),37.34,9
+Utrecht,52.103263,5.061644,Boy's Shirt (White),29.55,10
+Utrecht,52.103263,5.061644,Boy's Shorts (Blue),10.48,1
+Utrecht,52.103263,5.061644,Boy's Socks (Black),19.58,8
+Utrecht,52.103263,5.061644,Boy's Socks (Grey),19.16,9
+Utrecht,52.103263,5.061644,Boy's Socks (White),12.64,4
+Utrecht,52.103263,5.061644,Boy's Sweater (Green),44.17,8
+Utrecht,52.103263,5.061644,Boy's Sweater (Red),9.8,8
+Utrecht,52.103263,5.061644,Boy's Trousers (Black),39.32,0
+Utrecht,52.103263,5.061644,Boy's Trousers (Blue),34.06,5
+Utrecht,52.103263,5.061644,Boy's Trousers (White),43.71,2
+Utrecht,52.103263,5.061644,Girl's Coat (Blue),13.09,0
+Utrecht,52.103263,5.061644,Girl's Hoodie (White),39.91,7
+Utrecht,52.103263,5.061644,Girl's Jeans (Grey),48.75,4
+Utrecht,52.103263,5.061644,Girl's Pyjamas (Black),8.66,3
+Utrecht,52.103263,5.061644,Girl's Pyjamas (White),39.78,13
+Utrecht,52.103263,5.061644,Girl's Shorts (Green),38.34,4
+Utrecht,52.103263,5.061644,Girl's Shorts (Red),38.28,2
+Utrecht,52.103263,5.061644,Girl's Trousers (Red),39.16,5
+Utrecht,52.103263,5.061644,Men's Coat (Red),28.21,8
+Utrecht,52.103263,5.061644,Men's Hoodie (Red),24.71,9
+Utrecht,52.103263,5.061644,Men's Jeans (Grey),27.64,8
+Utrecht,52.103263,5.061644,Men's Pyjamas (Blue),48.39,4
+Utrecht,52.103263,5.061644,Men's Shorts (Black),10.33,4
+Utrecht,52.103263,5.061644,Women's Jacket (Black),14.34,2
+Utrecht,52.103263,5.061644,Women's Jacket (Blue),37.0,7
+Utrecht,52.103263,5.061644,Women's Jeans (Brown),29.49,1
+Utrecht,52.103263,5.061644,Women's Jeans (Red),7.18,3
+Utrecht,52.103263,5.061644,Women's Pyjamas (Grey),28.59,2
+Utrecht,52.103263,5.061644,Women's Shirt (Green),16.67,4
+Utrecht,52.103263,5.061644,Women's Skirt (Brown),13.97,8
+Utrecht,52.103263,5.061644,Women's Skirt (Green),5.65,3
+Utrecht,52.103263,5.061644,Women's Socks (Grey),39.89,2
+Utrecht,52.103263,5.061644,Women's Sweater (Brown),24.46,6
+Utrecht,52.103263,5.061644,Women's Trousers (Blue),29.51,1
+Vienna,48.231838,16.412798,Boy's Coat (Blue),10.24,3
+Vienna,48.231838,16.412798,Boy's Hoodie (Grey),26.14,1
+Vienna,48.231838,16.412798,Boy's Jeans (Black),16.64,1
+Vienna,48.231838,16.412798,Boy's Jeans (Blue),22.98,14
+Vienna,48.231838,16.412798,Boy's Pyjamas (Grey),23.32,8
+Vienna,48.231838,16.412798,Boy's Shirt (White),29.55,4
+Vienna,48.231838,16.412798,Boy's Shorts (Blue),10.48,2
