@@ -58,3 +58,48 @@ A conclusão é que não deve ser apagada sem antes validar se de fato não exis
 - O faturamento mensal cresce até **janeiro de 2022** (32.845,05). As quedas em fevereiro de 2021 e abril de 2022 vêm de **meses incompletos** (os dados começam em 08/02/2021 e terminam em 12/04/2022), não de queda real.
 ![Faturamento mensal](graficos/q1_faturamento_mensal.png)
 
+### Estoque (Query 2)
+
+| Medida | Unidades por produto e loja |
+|---|---|
+| Média | 6,08 |
+| Mediana | 5 |
+| Mínimo | 0 |
+| Máximo | 25 |
+
+![Boxplot do estoque por continente](graficos/q2_boxplot_continente.png)
+
+- **30 produtos estão zerados** (ruptura). Madrid e Mumbai têm 4 cada.
+- **6 outliers** acima de 18 unidades. O maior é Girl's Hoodie (White) em Sydney, com 25. São candidatos a transferência entre lojas ou promoção.
+- Os continentes têm estoques parecidos por produto. A Oceania tem a maior média (7,26) e a Europa, a menor (5,35).
+- **London tem só 1 produto no estoque**, mas fez 27 pedidos. Vale confirmar se o cadastro de estoque dessa loja está completo.
+
+![Estoque x faturamento](graficos/desafio_estoque_x_faturamento.png)
+
+Buenos Aires tem o maior estoque (299 unidades) e está entre as 3 lojas físicas que menos faturam. A correlação entre unidades em estoque e faturamento é fraca e negativa (−0,2). **O estoque não está distribuído de acordo com a demanda.**
+
+## Como executar
+
+Pré-requisitos: Python 3.10 ou mais recente.
+
+```bash
+git clone <link-do-repositorio>
+cd <pasta-do-repositorio>
+pip install pandas matplotlib seaborn
+python analise.py
+```
+
+Os gráficos são salvos na pasta `graficos/`. Para refazer os CSVs, rode as consultas de `consultas.sql` no FreeSQL e baixe o resultado com os nomes `query_01.csv` e `query_02.csv`.
+
+## Estrutura do repositório
+
+```
+├── README.md
+├── consulta.sql      
+├── query_01.csv       
+├── query_02.csv       
+├── analise.py         
+└── graficos/         
+```
+
+
